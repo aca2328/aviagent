@@ -1,6 +1,6 @@
 # Multi-stage build for VMware Avi LLM Agent with Python and MCP support
 # Stage 1: Build Go components
-FROM golang:1.25-alpine AS go-builder
+FROM golang:1.26-alpine AS go-builder
 
 # Install build dependencies
 RUN apk add --no-cache git ca-certificates tzdata
